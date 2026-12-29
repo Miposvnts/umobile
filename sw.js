@@ -1,6 +1,6 @@
 // U-Mobile: permite instalar el sistema como aplicación.
 // Siempre busca la versión más nueva en internet; la copia guardada solo se usa si no hay conexión.
-const CACHE = 'umobile-v0.66';
+const CACHE = 'umobile-v0.67';
 const BASE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   self.skipWaiting();
